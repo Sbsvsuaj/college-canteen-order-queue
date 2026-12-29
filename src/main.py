@@ -17,6 +17,8 @@ def main():
             price = input("Enter price (ex: 20): ")
             if item_id == "" or name == "" or price == "":
                 print("Error: item_id, name, price are required")
+            elif not price.isdigit() or int(price) <= 0:
+                print("Error: price must be a positive number")
             else:
                 print(f"Added: {item_id} {name} at {price}")
         elif choice == "2":
